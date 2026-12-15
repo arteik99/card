@@ -7,6 +7,24 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#171a1c">
 <title>有田英輝｜きくや美粧堂 浅草支店</title>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="有田英輝 デジタル名刺">
+<meta property="og:title" content="有田英輝｜きくや美粧堂 浅草支店">
+<meta property="og:description" content="きくや美粧堂 浅草支店 有田英輝の連絡先です。">
+<meta property="og:url" content="https://arteik99.github.io/card/">
+<meta property="og:image" content="https://arteik99.github.io/card/assets/arita-portrait.jpeg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="有田英輝の似顔絵">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="有田英輝｜きくや美粧堂 浅草支店">
+<meta name="twitter:description" content="きくや美粧堂 浅草支店 有田英輝の連絡先です。">
+<meta name="twitter:image" content="https://arteik99.github.io/card/assets/arita-portrait.jpeg">
 <style>
   :root {
     --bg: #171a1c;
@@ -63,9 +81,11 @@
     font-size: 15px;
     padding: 14px 16px;
     border-radius: 12px;
+    min-height: 48px;
   }
+  .btn:focus-visible, dd a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
   .btn-primary { background: var(--accent); color: var(--btn-text); }
-  .btn-line { background: #06c755; color: #fff; }
+  .btn-line { background: #00873c; color: #fff; } /* 白文字とのコントラスト比 4.5:1 以上 */
   dl {
     background: var(--card);
     border: 1px solid var(--line);
@@ -76,13 +96,36 @@
     display: grid;
     grid-template-columns: 96px 1fr;
     gap: 12px;
-    padding: 14px 16px;
+    padding: 8px 16px;
+    align-items: center;
     border-top: 1px solid var(--line);
   }
   .row:first-child { border-top: 0; }
-  dt { color: var(--muted); font-size: 12px; padding-top: 2px; }
+  dt { color: var(--muted); font-size: 12px; }
+  dd.addr { padding: 6px 0; }
   dd { font-size: 15px; word-break: break-all; }
-  dd a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--accent); }
+  dd a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--text);
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-underline-offset: 5px;
+  }
+  .qr {
+    text-align: center;
+    margin: 0 0 32px;
+  }
+  .qr img {
+    display: block;
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 8px;
+    border-radius: 10px;
+    background: #fff;
+  }
+  .qr p { color: var(--muted); font-size: 12px; }
   .note {
     color: var(--muted);
     font-size: 12px;
@@ -95,15 +138,15 @@
 <body>
 <main>
   <header>
-    <img class="portrait" src="assets/arita-portrait.jpeg" alt="有田英輝の似顔絵" onerror="this.style.display='none'">
+    <img class="portrait" src="assets/arita-portrait.jpeg" width="132" height="132" alt="有田英輝の似顔絵" onerror="this.style.display='none'">
     <p class="eyebrow">KIKUYA BISYODO · ASAKUSA</p>
     <h1>有田 英輝</h1>
     <p class="org">株式会社きくや美粧堂<br>浅草支店</p>
   </header>
 
   <div class="actions">
-    <a class="btn btn-primary" href="arita-eiki.vcf" download>連絡先を保存 ↓</a>
-    <a class="btn btn-line" href="https://line.me/ti/p/BKWFZ3TC_f" target="_blank" rel="noopener">LINEで友だち追加 ↗</a>
+    <a class="btn btn-primary" href="arita-eiki.vcf" download="arita-eiki.vcf" type="text/vcard">連絡先を保存 <span aria-hidden="true">↓</span></a>
+    <a class="btn btn-line" href="https://line.me/ti/p/BKWFZ3TC_f" target="_blank" rel="noopener">LINEで友だち追加 <span aria-hidden="true">↗</span></a>
   </div>
 
   <dl>
@@ -112,10 +155,15 @@
     <div class="row"><dt>メール</dt><dd><a href="mailto:kb-eiki.arita@keex.co.jp">kb-eiki.arita@keex.co.jp</a></dd></div>
     <div class="row"><dt>Instagram</dt><dd><a href="https://www.instagram.com/kikuya_arita/" target="_blank" rel="noopener">@kikuya_arita</a></dd></div>
     <div class="row"><dt>LINE WORKS</dt><dd><a href="https://works.do/R/ti/p/6052@keex" target="_blank" rel="noopener">プロフィールを開く</a></dd></div>
-    <div class="row"><dt>勤務先住所</dt><dd>〒111-0035<br>東京都台東区浅草2-27-7<br>浅草TFビル 3F</dd></div>
+    <div class="row"><dt>勤務先住所</dt><dd class="addr">〒111-0035<br>東京都台東区浅草2-27-7<br>浅草TFビル 3F</dd></div>
   </dl>
 
   <p class="note">連絡先を保存すると、電話番号やメールアドレスを<br>連絡先アプリに登録できます。</p>
+
+  <section class="qr" aria-label="このページのQRコード">
+    <img src="assets/qr.png" width="140" height="140" alt="このページ（https://arteik99.github.io/card/）を開くQRコード" loading="lazy">
+    <p>対面ではこのQRコードを読み取ってもらえます</p>
+  </section>
 
   <footer><p class="eyebrow">KIKUYA BISYODO · ASAKUSA</p></footer>
 </main>
